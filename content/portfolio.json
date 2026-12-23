@@ -169,8 +169,8 @@
       "status_en": "Personal project · local MVP · platform in development",
       "role_ru": "Моя роль: собрал интегрированный локальный MVP на Python/FastAPI/SQLite.",
       "role_en": "My role: built an integrated local MVP with Python/FastAPI/SQLite.",
-      "summary_ru": "Единая кодовая база с 15 функциональными демомодулями: обработка заявок, CRM, запись, поиск по знаниям, работа с CSV/PDF, автоматизация и аналитика. Безопасная браузерная витрина работает на синтетических данных. Публичная версия остаётся прототипом; развитие SaaS-функций продолжается отдельно и в демо не включено.",
-      "summary_en": "One codebase with 15 functional demo modules for lead handling, CRM, booking, knowledge search, CSV/PDF workflows, automation, and analytics. The safe browser showcase uses synthetic data. The public version remains a prototype; SaaS features are being developed separately and are not enabled in the demo.",
+      "summary_ru": "15 демомодулей: заявки, CRM, запись, база знаний (PDF/TXT, поиск с цитатами и privacy логов), CSV/PDF и аналитика. В ветке развития добавлены реестр подключений Ollama, семантический RAG с проверкой цитат, лимиты и HMAC-симулятор подписок (318 тестов, 86% покрытия). Витрина — синтетические данные без реальных платежей и LLM.",
+      "summary_en": "15 demo modules for leads, CRM, booking, knowledge search (PDF/TXT, cited search with access-log privacy), CSV/PDF, and analytics. Added an isolated Ollama registry, semantic RAG with citation checks, quotas, and an HMAC subscription simulator (318 tests, 86% coverage). Showcase uses synthetic data with no real billing or live LLMs.",
       "tech": "Python / FastAPI / SQLite / REST API / HTML, CSS, JavaScript / Pytest",
       "links": [
         {
@@ -367,6 +367,48 @@
           "url": "https://github.com/leonidchekin55/crm-team-workflow-demo"
         }
       ],
+      "include_in_resume": false
+    },
+    {
+      "slug": "github-repo-audit",
+      "title_ru": "GitHub Repo Audit · проверка уязвимостей зависимостей",
+      "title_en": "GitHub Repo Audit · dependency vulnerability scanner",
+      "status_ru": "Личный проект · приватный репозиторий",
+      "status_en": "Personal project · private repository",
+      "role_ru": "Моя роль: спроектировал и реализовал Python-сервис и API.",
+      "role_en": "My role: designed and built the Python service and API.",
+      "summary_ru": "Сервис без внешних зависимостей проверяет публичные GitHub-репозитории по базе OSV (poetry.lock, uv.lock, Pipfile.lock, requirements) без запуска кода и возвращает JSON/Markdown-отчёт. Есть Bearer-авторизация, опциональный токен GitHub API и лимиты запросов.",
+      "summary_en": "Zero-dependency service that scans public GitHub repos against OSV advisories (poetry.lock, uv.lock, Pipfile.lock, requirements) without executing code, returning JSON/Markdown reports. Includes bearer auth, optional GitHub API token, and rate limits.",
+      "tech": "Python 3.11+ / OSV API / GitHub API / REST API / JSON / Markdown",
+      "links": [],
+      "include_in_resume": true
+    },
+    {
+      "slug": "daily-social-publisher",
+      "title_ru": "Daily Social Publisher · автопубликация карточек",
+      "title_en": "Daily Social Publisher · automated social cards",
+      "status_ru": "Личный проект · приватный репозиторий",
+      "status_en": "Personal project · private repository",
+      "role_ru": "Моя роль: разработал пайплайн, хранилище состояния и проверки доставки.",
+      "role_en": "My role: built the pipeline, state storage, and delivery checks.",
+      "summary_ru": "Облачная публикация IT-карточек по расписанию (GitHub Actions + Cloudflare Worker/D1): генерация изображений Pillow, Telegram/VK/Meta адаптеры, устойчивые строковые ID, readback-проверки, идемпотентные контрольные точки и read-only аудит.",
+      "summary_en": "Scheduled cloud publishing of IT project cards (GitHub Actions + Cloudflare Worker/D1): Pillow graphics, Telegram/VK/Meta adapters, durable decimal IDs, readback checks, idempotent checkpoints, and read-only audit mode.",
+      "tech": "Python 3.12 / Cloudflare Workers / D1 / GitHub Actions / Pillow / Pytest",
+      "links": [],
+      "include_in_resume": false
+    },
+    {
+      "slug": "work-mode-focus-studio",
+      "title_ru": "Work Mode · Focus Studio и плагин для ИИ-агента",
+      "title_en": "Work Mode · Focus Studio & AI-agent plugin",
+      "status_ru": "Личный проект · локальный инструмент",
+      "status_en": "Personal project · local toolkit",
+      "role_ru": "Моя роль: спроектировал и собрал веб-приложение, macOS-скрипт и плагин.",
+      "role_en": "My role: designed and built the web app, macOS script, and plugin.",
+      "summary_ru": "Трёхуровневый инструмент фокусировки: офлайн-приложение Focus Studio (таймер, Дзен-режим, Web Audio шум, localStorage), скрипт автоматизации macOS (Shortcuts Focus, управление громкостью уведомлений) и навык/плагин для Antigravity.",
+      "summary_en": "Three-layer focus toolkit: offline Focus Studio web app (timer, Zen mode, Web Audio noise, localStorage), macOS automation script (Shortcuts Focus, alert volume control), and an Antigravity skill/plugin.",
+      "tech": "HTML / CSS / JavaScript / Web Audio API / Bash / macOS Shortcuts",
+      "links": [],
       "include_in_resume": false
     }
   ]
