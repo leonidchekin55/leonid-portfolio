@@ -68,8 +68,8 @@
       "text": "В командном проекте реализовал MQTT-контур с центральным брокером, валидацией телеметрии, durable inbox в PostgreSQL, записью в InfluxDB, статусами online/offline и симулятором ESP32. Добавил 5-минутную агрегацию и ML-оценку аномалий/алертов. Код — в проектной ветке; production-запуск зависит от настройки облачного окружения.",
       "links": [
         {
-          "label": "Демо",
-          "url": "https://city-sentinel-frontend.onrender.com/"
+          "label": "Демо панели операций",
+          "url": "https://city-sentinel-operations.leonidchekin55.chatgpt.site/"
         }
       ]
     },
@@ -170,7 +170,7 @@
       "role_ru": "Моя роль: собрал интегрированный локальный MVP на Python/FastAPI/SQLite.",
       "role_en": "My role: built an integrated local MVP with Python/FastAPI/SQLite.",
       "summary_ru": "15 демомодулей: заявки, CRM, поиск по PDF/TXT с цитатами, аналитика. В ветке: реестр Ollama, RAG, лимиты, HMAC-симулятор подписок (318 тестов, 86%). Синтетические данные.",
-      "summary_en": "15 demo modules for leads, CRM, booking, knowledge search (PDF/TXT, cited search with access-log privacy), CSV/PDF, and analytics. Added an isolated Ollama registry, semantic RAG with citation checks, quotas, and an HMAC subscription simulator (318 tests, 86% coverage). Showcase uses synthetic data with no real billing or live LLMs.",
+      "summary_en": "15 demo modules: leads, CRM, PDF/TXT search with citations, and analytics. Dev branch adds an isolated Ollama registry, semantic RAG, quotas, and an HMAC subscription simulator (318 tests, 86% coverage). Synthetic data only.",
       "tech": "Python / FastAPI / SQLite / REST API / HTML, CSS, JavaScript / Pytest",
       "links": [
         {
@@ -338,7 +338,7 @@
       "role_ru": "Моя роль: доработал проверку данных и идемпотентность, проверил расчёты и повторы запросов.",
       "role_en": "My role: refined input validation and idempotency, and verified calculations and request retries.",
       "summary_ru": "FastAPI API поездок и дневных сводок с UI: проверка сумм/интервалов, идемпотентность и 409 при конфликте повтора. Локальный JSON-прототип без реальных платежей.",
-      "summary_en": "A FastAPI app with trip and daily-summary APIs plus a responsive web interface. It validates amounts and time intervals, handles retries without duplicates, and returns a conflict when a repeated ID carries different data. Local JSON storage is intended for a single-process prototype; no real payments are processed.",
+      "summary_en": "FastAPI trip and daily-summary API with UI: amount/interval validation, idempotency, and 409 on conflicting retries. Single-process JSON prototype; no real payments.",
       "tech": "Python / FastAPI / HTML / CSS / JavaScript / JSON / Pytest",
       "links": [
         {
@@ -376,9 +376,9 @@
       "status_ru": "Личный проект · приватный репозиторий",
       "status_en": "Personal project · private repository",
       "role_ru": "Моя роль: разработал Python-сервис и API.",
-      "role_en": "My role: designed and built the Python service and API.",
+      "role_en": "My role: built the Python service and API.",
       "summary_ru": "Проверка публичных репозиториев по OSV (poetry.lock, uv.lock, Pipfile.lock, requirements) без запуска кода: JSON/Markdown, Bearer-токен и лимиты.",
-      "summary_en": "Zero-dependency service that scans public GitHub repos against OSV advisories (poetry.lock, uv.lock, Pipfile.lock, requirements) without executing code, returning JSON/Markdown reports. Includes bearer auth, optional GitHub API token, and rate limits.",
+      "summary_en": "Scans public GitHub repos against OSV advisories (poetry.lock, uv.lock, Pipfile.lock, requirements) without executing code: JSON/Markdown reports, bearer auth, and rate limits.",
       "tech": "Python 3.11+ / OSV API / GitHub API / REST API / JSON / Markdown",
       "links": [],
       "include_in_resume": true
@@ -408,6 +408,20 @@
       "summary_ru": "Трёхуровневый инструмент фокусировки: офлайн-приложение Focus Studio (таймер, Дзен-режим, Web Audio шум, localStorage), скрипт автоматизации macOS (Shortcuts Focus, управление громкостью уведомлений) и навык/плагин для Antigravity.",
       "summary_en": "Three-layer focus toolkit: offline Focus Studio web app (timer, Zen mode, Web Audio noise, localStorage), macOS automation script (Shortcuts Focus, alert volume control), and an Antigravity skill/plugin.",
       "tech": "HTML / CSS / JavaScript / Web Audio API / Bash / macOS Shortcuts",
+      "links": [],
+      "include_in_resume": false
+    },
+    {
+      "slug": "svg-illustration-composer",
+      "title_ru": "SVG Illustration Composer · плагин Figma и веб-редактор",
+      "title_en": "SVG Illustration Composer · Figma plugin & web editor",
+      "status_ru": "Личный проект · локальный инструмент",
+      "status_en": "Personal project · local toolkit",
+      "role_ru": "Моя роль: реализовал логику компоновки, работу с палитрами, UI и экспорт SVG.",
+      "role_en": "My role: built composition logic, palette tooling, UI, and clean SVG export.",
+      "summary_ru": "Два офлайн-инструмента для сборки векторных сцен из библиотеки компонентов: плагин для Figma Design (форматы кадра, импорт палитр HEX/JSON/.gpl, 11/11 тестов node --test) и браузерный редактор (18 SVG, трансформации слоёв, уникальные префиксы градиентов/масок, чистый экспорт SVG).",
+      "summary_en": "Two offline tools for assembling vector scenes from a component library: a Figma Design plugin (frame presets, HEX/JSON/.gpl palette import, 11/11 passing node --test checks) and a browser editor (18 SVGs, layer transforms, unique gradient/mask ID prefixes, clean SVG export).",
+      "tech": "JavaScript / Figma Plugin API / SVG / HTML / CSS / node:test",
       "links": [],
       "include_in_resume": false
     }
