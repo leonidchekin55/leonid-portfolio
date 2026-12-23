@@ -169,8 +169,8 @@
       "status_en": "Personal project · local MVP · platform in development",
       "role_ru": "Моя роль: собрал интегрированный локальный MVP на Python/FastAPI/SQLite.",
       "role_en": "My role: built an integrated local MVP with Python/FastAPI/SQLite.",
-      "summary_ru": "Единая кодовая база с 15 функциональными демомодулями: обработка заявок, CRM, запись, поиск по знаниям, работа с CSV/PDF, автоматизация и аналитика. Безопасная браузерная витрина работает на синтетических данных. Публичная версия остаётся прототипом; развитие SaaS-функций продолжается отдельно и в демо не включено.",
-      "summary_en": "One codebase with 15 functional demo modules for lead handling, CRM, booking, knowledge search, CSV/PDF workflows, automation, and analytics. The safe browser showcase uses synthetic data. The public version remains a prototype; SaaS features are being developed separately and are not enabled in the demo.",
+      "summary_ru": "15 демомодулей: заявки, CRM, поиск по PDF/TXT с цитатами, аналитика. В ветке: реестр Ollama, RAG, лимиты, HMAC-симулятор подписок (318 тестов, 86%). Синтетические данные.",
+      "summary_en": "15 demo modules for leads, CRM, booking, knowledge search (PDF/TXT, cited search with access-log privacy), CSV/PDF, and analytics. Added an isolated Ollama registry, semantic RAG with citation checks, quotas, and an HMAC subscription simulator (318 tests, 86% coverage). Showcase uses synthetic data with no real billing or live LLMs.",
       "tech": "Python / FastAPI / SQLite / REST API / HTML, CSS, JavaScript / Pytest",
       "links": [
         {
@@ -337,7 +337,7 @@
       "status_en": "Coding assignment · local prototype",
       "role_ru": "Моя роль: доработал проверку данных и идемпотентность, проверил расчёты и повторы запросов.",
       "role_en": "My role: refined input validation and idempotency, and verified calculations and request retries.",
-      "summary_ru": "FastAPI-приложение с API поездок и дневных сводок и адаптивным веб-интерфейсом. Проверяет суммы и интервалы времени, обрабатывает повторную отправку без дублей и возвращает конфликт, если повторный запрос меняет данные. Использует локальный JSON-файл только для однопроцессного прототипа; реальные платежи не обрабатываются.",
+      "summary_ru": "FastAPI API поездок и дневных сводок с UI: проверка сумм/интервалов, идемпотентность и 409 при конфликте повтора. Локальный JSON-прототип без реальных платежей.",
       "summary_en": "A FastAPI app with trip and daily-summary APIs plus a responsive web interface. It validates amounts and time intervals, handles retries without duplicates, and returns a conflict when a repeated ID carries different data. Local JSON storage is intended for a single-process prototype; no real payments are processed.",
       "tech": "Python / FastAPI / HTML / CSS / JavaScript / JSON / Pytest",
       "links": [
@@ -367,6 +367,48 @@
           "url": "https://github.com/leonidchekin55/crm-team-workflow-demo"
         }
       ],
+      "include_in_resume": false
+    },
+    {
+      "slug": "github-repo-audit",
+      "title_ru": "GitHub Repo Audit · проверка уязвимостей зависимостей",
+      "title_en": "GitHub Repo Audit · dependency vulnerability scanner",
+      "status_ru": "Личный проект · приватный репозиторий",
+      "status_en": "Personal project · private repository",
+      "role_ru": "Моя роль: разработал Python-сервис и API.",
+      "role_en": "My role: designed and built the Python service and API.",
+      "summary_ru": "Проверка публичных репозиториев по OSV (poetry.lock, uv.lock, Pipfile.lock, requirements) без запуска кода: JSON/Markdown, Bearer-токен и лимиты.",
+      "summary_en": "Zero-dependency service that scans public GitHub repos against OSV advisories (poetry.lock, uv.lock, Pipfile.lock, requirements) without executing code, returning JSON/Markdown reports. Includes bearer auth, optional GitHub API token, and rate limits.",
+      "tech": "Python 3.11+ / OSV API / GitHub API / REST API / JSON / Markdown",
+      "links": [],
+      "include_in_resume": true
+    },
+    {
+      "slug": "daily-social-publisher",
+      "title_ru": "Daily Social Publisher · автопубликация карточек",
+      "title_en": "Daily Social Publisher · automated social cards",
+      "status_ru": "Личный проект · приватный репозиторий",
+      "status_en": "Personal project · private repository",
+      "role_ru": "Моя роль: разработал пайплайн, хранилище состояния и проверки доставки.",
+      "role_en": "My role: built the pipeline, state storage, and delivery checks.",
+      "summary_ru": "Облачная публикация IT-карточек по расписанию (GitHub Actions + Cloudflare Worker/D1): генерация изображений Pillow, Telegram/VK/Meta адаптеры, устойчивые строковые ID, readback-проверки, идемпотентные контрольные точки и read-only аудит.",
+      "summary_en": "Scheduled cloud publishing of IT project cards (GitHub Actions + Cloudflare Worker/D1): Pillow graphics, Telegram/VK/Meta adapters, durable decimal IDs, readback checks, idempotent checkpoints, and read-only audit mode.",
+      "tech": "Python 3.12 / Cloudflare Workers / D1 / GitHub Actions / Pillow / Pytest",
+      "links": [],
+      "include_in_resume": false
+    },
+    {
+      "slug": "work-mode-focus-studio",
+      "title_ru": "Work Mode · Focus Studio и плагин для ИИ-агента",
+      "title_en": "Work Mode · Focus Studio & AI-agent plugin",
+      "status_ru": "Личный проект · локальный инструмент",
+      "status_en": "Personal project · local toolkit",
+      "role_ru": "Моя роль: спроектировал и собрал веб-приложение, macOS-скрипт и плагин.",
+      "role_en": "My role: designed and built the web app, macOS script, and plugin.",
+      "summary_ru": "Трёхуровневый инструмент фокусировки: офлайн-приложение Focus Studio (таймер, Дзен-режим, Web Audio шум, localStorage), скрипт автоматизации macOS (Shortcuts Focus, управление громкостью уведомлений) и навык/плагин для Antigravity.",
+      "summary_en": "Three-layer focus toolkit: offline Focus Studio web app (timer, Zen mode, Web Audio noise, localStorage), macOS automation script (Shortcuts Focus, alert volume control), and an Antigravity skill/plugin.",
+      "tech": "HTML / CSS / JavaScript / Web Audio API / Bash / macOS Shortcuts",
+      "links": [],
       "include_in_resume": false
     }
   ]
