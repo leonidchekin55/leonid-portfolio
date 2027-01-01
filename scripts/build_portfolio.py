@@ -77,6 +77,14 @@ def update_html(path: Path, data: dict, lang: str) -> None:
     start = source.index(START) + len(START)
     end = source.index(END)
     source = source[:start] + "\n" + cards + "\n" + source[end:]
+    location = data["resume"]["location_en" if lang == "en" else "location"]
+    source, location_count = re.subn(
+        r'(<span data-work-location>)[^<]*(</span>)',
+        lambda match: match[1] + html.escape(location) + match[2],
+        source,
+    )
+    if location_count != 1:
+        raise ValueError(f"expected one work-location span in {path.name}")
     path.write_text(source, encoding="utf-8")
 
 
@@ -122,7 +130,7 @@ def build_pdf(data: dict) -> None:
     story.append(Paragraph(pdf_text(profile["title"]), subtitle))
     story.append(Paragraph(pdf_text(f'{profile["phone"]} · {profile["email"]} · Telegram: {profile["telegram"]}'), contact))
     github = link_markup([{"label": f'GitHub: {profile["github_url"].removeprefix("https://")}', "url": profile["github_url"]}])
-    story.append(Paragraph(f'{pdf_text(profile["location"])} · удалённая работа · {github}', contact))
+    story.append(Paragraph(f'{pdf_text(profile["location"])} · {github}', contact))
     story.append(Paragraph("Профессиональный профиль", h1))
     story.append(Paragraph(pdf_text(profile["summary"]), body))
     story.append(Paragraph("Ключевые компетенции", h1))
