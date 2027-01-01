@@ -27,7 +27,7 @@ def paragraphs() -> list[dict]:
         ("title", resume["name"]),
         ("subtitle", resume["title"]),
         ("contact", f'{resume["phone"]} · {resume["email"]} · Telegram: {resume["telegram"]}'),
-        ("contact", f'{resume["location"]} · удалённая работа'),
+        ("contact", resume["location"]),
         ("h1", "Профессиональный профиль"),
         ("body", resume["summary"]),
         ("h1", "Ключевые компетенции"),
